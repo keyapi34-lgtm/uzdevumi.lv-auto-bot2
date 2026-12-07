@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Uzdevumi Autopilot",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.uzdevumi.lv/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.uzdevumi.lv/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
